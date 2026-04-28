@@ -1,0 +1,8 @@
+Product photos in this folder were downloaded from Unsplash for local storefront presentation.
+
+Files:
+- life-jacket.jpg
+- nav-lights.jpg
+- gps-mount.jpg
+- fishing-kit.jpg
+- engine-oil.jpg

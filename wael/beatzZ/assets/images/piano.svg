@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260">
+  <defs>
+    <linearGradient id="p" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#6ae6ff"/>
+      <stop offset="1" stop-color="#ff3355"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="260" rx="22" fill="#0b1220"/>
+  <rect x="18" y="18" width="384" height="224" rx="18" fill="#0f1b33" stroke="#1f2f55"/>
+  <rect x="70" y="70" width="280" height="120" rx="14" fill="url(#p)" opacity="0.22"/>
+  <rect x="92" y="96" width="236" height="70" rx="10" fill="#0b1220" stroke="#1f2f55"/>
+  <g opacity="0.9">
+    <rect x="104" y="104" width="18" height="54" fill="#e8efff"/>
+    <rect x="124" y="104" width="18" height="54" fill="#e8efff"/>
+    <rect x="144" y="104" width="18" height="54" fill="#e8efff"/>
+    <rect x="164" y="104" width="18" height="54" fill="#e8efff"/>
+    <rect x="184" y="104" width="18" height="54" fill="#e8efff"/>
+    <rect x="204" y="104" width="18" height="54" fill="#e8efff"/>
+    <rect x="224" y="104" width="18" height="54" fill="#e8efff"/>
+    <rect x="244" y="104" width="18" height="54" fill="#e8efff"/>
+    <rect x="264" y="104" width="18" height="54" fill="#e8efff"/>
+    <rect x="284" y="104" width="18" height="54" fill="#e8efff"/>
+  </g>
+  <g opacity="0.8">
+    <rect x="116" y="104" width="12" height="34" fill="#0b1220"/>
+    <rect x="156" y="104" width="12" height="34" fill="#0b1220"/>
+    <rect x="196" y="104" width="12" height="34" fill="#0b1220"/>
+    <rect x="236" y="104" width="12" height="34" fill="#0b1220"/>
+    <rect x="276" y="104" width="12" height="34" fill="#0b1220"/>
+  </g>
+  <text x="28" y="238" fill="#9bb0d0" font-family="system-ui,Segoe UI,Arial" font-size="14">Digital Piano</text>
+</svg>
+

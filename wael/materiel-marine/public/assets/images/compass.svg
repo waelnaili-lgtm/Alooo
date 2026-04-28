@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34b7ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2de0c2" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="140" height="140" rx="28" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  <circle cx="80" cy="80" r="44" fill="url(#g)" stroke="rgba(233,242,255,0.22)" stroke-width="2"/>
+  <circle cx="80" cy="80" r="30" fill="rgba(0,0,0,0.18)" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  <path d="M80 48v8" stroke="rgba(233,242,255,0.9)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M80 104v8" stroke="rgba(233,242,255,0.9)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M48 80h8" stroke="rgba(233,242,255,0.9)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M104 80h8" stroke="rgba(233,242,255,0.9)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M90 70l-24 24 34-10z" fill="rgba(233,242,255,0.9)"/>
+  <path d="M78 82l16-16-22 8z" fill="rgba(52,183,255,0.75)"/>
+</svg>

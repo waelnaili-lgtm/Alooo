@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071327"/>
+      <stop offset="1" stop-color="#0b2a3a"/>
+    </linearGradient>
+    <linearGradient id="j" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb020"/>
+      <stop offset="1" stop-color="#ff7a18"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <circle cx="720" cy="130" r="86" fill="rgba(56,189,248,.18)"/>
+  <circle cx="740" cy="110" r="56" fill="rgba(34,211,238,.18)"/>
+  <g transform="translate(120,110)">
+    <path d="M210 40c0 60 48 108 108 108s108-48 108-108" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="22" stroke-linecap="round"/>
+    <path d="M138 118c30 86 60 170 90 252 10 28 34 46 64 46h52c30 0 54-18 64-46 30-82 60-166 90-252 10-28-8-58-38-66l-62-16c-20-6-42 2-54 20l-24 36c-10 16-34 16-44 0l-24-36c-12-18-34-26-54-20l-62 16c-30 8-48 38-38 66z" fill="url(#j)" stroke="rgba(0,0,0,.25)" stroke-width="3"/>
+    <path d="M266 196h104" stroke="rgba(255,255,255,.55)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M244 260h148" stroke="rgba(255,255,255,.45)" stroke-width="14" stroke-linecap="round"/>
+    <path d="M226 324h184" stroke="rgba(255,255,255,.35)" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="318" cy="86" r="18" fill="rgba(255,255,255,.6)"/>
+  </g>
+  <text x="36" y="560" fill="rgba(255,255,255,.75)" font-family="Segoe UI, Arial, sans-serif" font-size="28">Safety Gear</text>
+</svg>
